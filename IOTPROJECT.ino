@@ -4,12 +4,13 @@
 #include <dht11.h>
 #include <WiFi.h>
 #include <WebServer.h>
+#include "secrets.h"   // Wi-Fi credentials (not committed, see secrets.example.h)
 
 rgb_lcd lcd;
 dht11 DHT;
 
-const char* ssid     = "iPhone";      
-const char* password = "Daniel11";  
+const char* ssid     = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 WebServer server(80);
 

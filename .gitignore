@@ -1,0 +1,13 @@
+# Local credentials (copy secrets.example.h to secrets.h)
+secrets.h
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
